@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeChactClientForm", "LeChactClientForm\LeChactClientForm.csproj", "{CE15BBFA-0507-41C3-8E25-04F4ECF98096}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server\Server.csproj", "{4217DDEA-B4FD-40BD-B1F2-353F652919ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE15BBFA-0507-41C3-8E25-04F4ECF98096}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE15BBFA-0507-41C3-8E25-04F4ECF98096}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE15BBFA-0507-41C3-8E25-04F4ECF98096}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE15BBFA-0507-41C3-8E25-04F4ECF98096}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4217DDEA-B4FD-40BD-B1F2-353F652919ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4217DDEA-B4FD-40BD-B1F2-353F652919ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4217DDEA-B4FD-40BD-B1F2-353F652919ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4217DDEA-B4FD-40BD-B1F2-353F652919ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4AD820A-C869-44C8-84BC-46301BAEC8F1}
+	EndGlobalSection
+EndGlobal
